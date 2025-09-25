@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  spark-segmentation:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: spark-client
+    volumes:
+      - ./data:/home/joyvan/data
+      - ./clean_data:/home/joyvan/clean_data
+      - ./output:/output                #  volume pour la sauvegarde modèle/clusters
+    working_dir: /home/joyvan
+    environment:
+      - SPARK_DRIVER_MEMORY=2g
+      - SPARK_EXECUTOR_MEMORY=2g
+      - PYTHONUNBUFFERED=1             #  pour afficher les print() sans buffer
+      - SPARK_SQL_SHUFFLE_PARTITIONS=50  # moins de partitions pour limiter l'overhead
+    command: ["python", "-u", "segmentation.py"]

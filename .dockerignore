@@ -1,0 +1,33 @@
+# Fichiers et dossiers inutiles dans l'image Docker
+*.csv
+*.parquet
+*.pkl
+*.zip
+*.gz
+*.tar
+*.ipynb
+*.ipynb_checkpoints
+
+# Dossiers Python
+__pycache__/
+*.py[cod]
+.env
+.venv/
+env/
+*.egg-info/
+
+# Fichiers/dossiers de logs ou de résultats
+logs/
+outputs/
+results/
+rapport_clusters.csv
+
+# Dossiers liés à l'OS ou IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Données lourdes ou montées via volume
+data/

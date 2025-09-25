@@ -1,0 +1,15 @@
+# Ignorer les fichiers CSV
+*.csv
+
+# (ou plus ciblé si besoin)
+data/*.csv
+
+# Fichiers temporaires
+*.log
+*.tmp
+
+# Fichiers Python
+__pycache__/
+*.pyc
+"output/" 
+"data/2019-Oct.csv" 
